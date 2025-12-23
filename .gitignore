@@ -1,0 +1,32 @@
+# Visual Studio temp files
+.vs/
+*.vcxproj.user
+*.sln.docstates
+
+# Build folders
+Debug/
+Release/
+x64/
+bin/
+obj/
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.ilk
+*.pdb
+*.exp
+
+# Cache
+*.ipch
+*.log
+*.tlog
+*.lastbuildstate
+
+# Other temp files
+*.user
+*.opensdf
+*.sdf
+*.cache
+*.db
